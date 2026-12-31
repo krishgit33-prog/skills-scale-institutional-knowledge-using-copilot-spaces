@@ -26,6 +26,7 @@ Applies to all cross-functional projects that deliver product features, services
 - Sprint/Iteration Backlog
 - Acceptance Criteria & Definition of Done
 - Risk Register
+- Decision Log
 - Retrospective notes and action items
 
 ## Lifecycle (high-level)
@@ -40,6 +41,12 @@ Applies to all cross-functional projects that deliver product features, services
 - Twice-weekly standups for delivery team (or as agreed)
 - Monthly stakeholder updates
 - Ad-hoc escalations as needed
+
+## Decision and Escalation Guidance
+- Record product, scope, technical, and release decisions in a shared decision log.
+- The Product Manager owns outcome and priority decisions; the Technical Lead owns implementation-approach recommendations; the Project Manager owns delivery-plan decisions; QA provides go/no-go evidence.
+- Escalate when a decision exceeds agreed scope, budget, schedule, or risk tolerance, or when cross-team authority is required.
+- Use the process in [Risk Management & Communication](octoacme-risks-and-communication.md) for triggers and ownership.
 
 ## How to use these docs
 - Keep the Project Charter updated in the project repo.
