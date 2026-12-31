@@ -27,6 +27,8 @@ After each sprint, release, or important milestone. Also after incidents.
 - Owner:
 - Due date:
 - Success criteria:
+- Status:
+- Evidence or metric:
 
 ## Continuous Improvement Culture
 - Measure impact of action items

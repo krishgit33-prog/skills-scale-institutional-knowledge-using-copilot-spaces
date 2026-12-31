@@ -25,9 +25,26 @@ Standardize how OctoAcme releases features to production to reduce risk and impr
 
 ## Rollback & Incident Playbook
 - If a deployment fails or causes a critical issue:
-  - Trigger incident response and notify on-call
-  - Rollback to last known-good release if necessary
-  - Triage root cause and capture action items
+  - Assign an incident owner and classify impact and severity
+  - Notify on-call, Security where applicable, Support/Operations, and stakeholders
+  - Capture a timestamped incident timeline and send the first update promptly
+  - Roll back to the last known-good release when the release is the likely cause and rollback criteria are met
+  - Preserve evidence and logs before remediation changes where possible
+  - Triage root cause and capture follow-up actions in the backlog
+
+## Severity and Rollback Guidance
+- Sev 1: widespread or severe customer impact, data risk, or critical service loss. Page the incident owner, engage Security/Support/Operations immediately, and consider rollback as the first mitigation.
+- Sev 2: significant but contained impact or major degradation. Assign an incident owner, provide frequent updates, and set a rollback or mitigation decision deadline.
+- Sev 3: limited impact with a workable workaround. Track through the normal incident process and decide whether rollback or a follow-up fix is safer.
+
+Rollback is generally preferred when the release is identified as the primary cause, the rollback is known to be safe, and user impact is increasing faster than a fix can be verified. The Technical Lead recommends rollback, the incident owner authorizes the action, and stakeholder communications explain customer impact and recovery status.
+
+## Post-Deploy Verification
+- Confirm health checks and key service indicators
+- Run critical end-to-end smoke tests
+- Verify usage, error, latency, and security signals
+- Confirm Support/Operations has release and rollback information
+- Record evidence, owners, and unresolved risks in the release record
 
 ## Release Notes Template
 - Release name / number:
